@@ -11,8 +11,8 @@
 
 | Algorithm       | Time Complexity | Space Complexity | Implementation |
 |-----------------|----------------|------------------|----------------|
-| Insertion Sort  | O(n^2)         | O(1)             | [InsertionSort.java](../../src/main/java/com/clrs/part1_foundations/ch02_getting_started/InsertionSort.java) |
-| Merge Sort      | O(n log n)     | O(n)             | [MergeSort.java](../../src/main/java/com/clrs/part1_foundations/ch02_getting_started/MergeSort.java) |
+| Insertion Sort  | O(n^2)         | O(1)             | [InsertionSort.java](../InsertionSort.java) |
+| Merge Sort      | O(n log n)     | O(n)             | [MergeSort.java](../MergeSort.java) |
 
 ## Notes
 
